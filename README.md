@@ -18,6 +18,7 @@ I'm now a developer that strives for clean code with the suited tools for the ta
 
 
 ![Framework: Quarkus](https://img.shields.io/badge/Quarkus-374151?style=flat&logo=Quarkus)
+![Framework: Spring](https://img.shields.io/badge/Spring-%236DB33F.svg?style=flat&logo=Spring&logoColor=white)
 ![Framework: Compose](https://img.shields.io/badge/Compose-4285F4?style=flat&logo=jetpack-compose&logoColor=white)
 
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-374151?style=flat&logo=apache-kafka&logoColor=yellow)
